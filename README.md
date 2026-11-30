@@ -43,6 +43,9 @@
 
 <ul>
   <li>
+    <a href="https://medium.com/@rmliantsoa/what-cqrs-on-aws-looks-like-ad68d6936709">What CQRS on AWS Looks Like</a> — Nov 30, 2026 • 3 min read
+  </li>
+  <li>
     <a href="https://medium.com/@rmliantsoa/what-a-circuit-breaker-on-aws-looks-like-bbd5ced1b5bf">What a Circuit Breaker on AWS Looks Like</a> — Nov 30, 2026 • 3 min read
   </li>
   <li>
