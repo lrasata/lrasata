@@ -43,6 +43,9 @@
 
 <ul>
   <li>
+    <a href="https://medium.com/@rmliantsoa/what-a-circuit-breaker-on-aws-looks-like-bbd5ced1b5bf">What a Circuit Breaker on AWS Looks Like</a> — Nov 30, 2026 • 3 min read
+  </li>
+  <li>
     <a href="https://medium.com/@rmliantsoa/the-orchestrated-saga-explained-with-a-london-weekend-39ba1ad16d24">The Orchestrated Saga, Explained with a London Weekend</a> — Nov 21, 2026 • 5 min read
   </li>
   <li>
