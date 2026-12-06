@@ -104,27 +104,6 @@
 
   <tr>
     <td align="center" width="240">
-      <a href="https://github.com/lrasata/apply-relay">
-        <strong>Apply Relay</strong><br />
-        <img src="./docs/eda.png" width="200px" alt="Apply Relay event-driven architecture" />
-      </a>
-    </td>
-    <td>
-      <p>
-        Event-driven job application pipeline: five Python Lambda microservices that talk only through events (SNS → SQS fan-out), with idempotent consumers, dead-letter queues and end-to-end tracing.
-      </p>
-      <p>
-        ☁️ <strong>AWS:</strong> Lambda, API Gateway, SNS, SQS, DynamoDB, S3, SES, CloudWatch, X-Ray<br />
-        🧱 <strong>IaC:</strong> Terraform<br />
-        🔁 <strong>CI/CD:</strong> Yes (GitHub Actions, OIDC)<br />
-        🎯 <strong>Shows:</strong> choreography, fan-out with filter policies, idempotent consumers, DLQs, end-to-end tracing<br />
-        🧠 <strong>Complexity:</strong> Medium
-      </p>
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" width="240">
       <a href="https://github.com/lrasata/infra-image-uploader">
         <strong>File Uploader</strong><br />
         <img src="./docs/upload-image-infra.png" width="200px" alt="Image uploader infrastructure" />
